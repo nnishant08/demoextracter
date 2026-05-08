@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Markdown report styles */
+.report-content h1 {
+  @apply text-2xl font-bold mt-6 mb-3 text-gray-900;
+}
+.report-content h2 {
+  @apply text-xl font-semibold mt-5 mb-2 text-gray-800 border-b border-gray-200 pb-1;
+}
+.report-content h3 {
+  @apply text-lg font-medium mt-4 mb-2 text-gray-700;
+}
+.report-content p {
+  @apply mb-3 text-gray-600 leading-relaxed;
+}
+.report-content ul {
+  @apply mb-3 ml-6 list-disc text-gray-600;
+}
+.report-content ol {
+  @apply mb-3 ml-6 list-decimal text-gray-600;
+}
+.report-content li {
+  @apply mb-1;
+}
+.report-content table {
+  @apply w-full border-collapse mb-4 text-sm;
+}
+.report-content th {
+  @apply bg-gray-100 border border-gray-200 px-3 py-2 text-left font-semibold text-gray-700;
+}
+.report-content td {
+  @apply border border-gray-200 px-3 py-2 text-gray-600;
+}
+.report-content code {
+  @apply bg-gray-100 rounded px-1 py-0.5 text-sm font-mono;
+}
+.report-content pre {
+  @apply bg-gray-900 text-gray-100 rounded-lg p-4 mb-4 overflow-x-auto;
+}
+.report-content pre code {
+  @apply bg-transparent text-gray-100;
+}
+.report-content strong {
+  @apply font-semibold text-gray-800;
+}
+.report-content hr {
+  @apply my-4 border-gray-200;
+}

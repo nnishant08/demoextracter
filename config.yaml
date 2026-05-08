@@ -1,0 +1,19 @@
+extraction:
+  scene_detection_threshold: 0.3
+  fallback_fps: 0.2
+  max_frames: 60
+  target_scenes_min: 8
+  target_scenes_max: 25
+
+transcription:
+  model: "base"
+  language: null
+
+analysis:
+  model: "claude-sonnet-4-20250514"
+  synthesis_model: "claude-sonnet-4-20250514"
+  max_frames_per_scene: 3
+  batch_scenes: 5
+
+output:
+  formats: ["markdown", "yaml", "mermaid", "json"]
